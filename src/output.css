@@ -403,6 +403,9 @@
   .bg-\[\#D7B18D\] {
     background-color: #D7B18D;
   }
+  .bg-\[\#F4F4F5\] {
+    background-color: #F4F4F5;
+  }
   .p-\[5px\] {
     padding: 5px;
   }
@@ -444,6 +447,18 @@
   }
   .px-\[30px\] {
     padding-inline: 30px;
+  }
+  .px-\[35px\] {
+    padding-inline: 35px;
+  }
+  .px-\[50px\] {
+    padding-inline: 50px;
+  }
+  .px-\[60px\] {
+    padding-inline: 60px;
+  }
+  .px-\[200px\] {
+    padding-inline: 200px;
   }
   .py-\[9px\] {
     padding-block: 9px;
@@ -493,6 +508,10 @@
   }
   .text-\[120px\] {
     font-size: 120px;
+  }
+  .font-\[300\] {
+    --tw-font-weight: 300;
+    font-weight: 300;
   }
   .font-\[500\] {
     --tw-font-weight: 500;
@@ -596,6 +615,21 @@
       align-items: center;
     }
   }
+  .lg\:justify-between {
+    @media (width >= 64rem) {
+      justify-content: space-between;
+    }
+  }
+  .lg\:gap-\[0px\] {
+    @media (width >= 64rem) {
+      gap: 0px;
+    }
+  }
+  .lg\:gap-\[10px\] {
+    @media (width >= 64rem) {
+      gap: 10px;
+    }
+  }
   .lg\:gap-\[20px\] {
     @media (width >= 64rem) {
       gap: 20px;
@@ -614,6 +648,16 @@
   .lg\:p-\[10px\] {
     @media (width >= 64rem) {
       padding: 10px;
+    }
+  }
+  .lg\:p-\[20px\] {
+    @media (width >= 64rem) {
+      padding: 20px;
+    }
+  }
+  .lg\:p-\[20x\] {
+    @media (width >= 64rem) {
+      padding: 20x;
     }
   }
   .lg\:px-\[0px\] {
@@ -636,6 +680,11 @@
       text-align: start;
     }
   }
+  .lg\:text-\[0px\] {
+    @media (width >= 64rem) {
+      font-size: 0px;
+    }
+  }
   .lg\:text-\[5px\] {
     @media (width >= 64rem) {
       font-size: 5px;
@@ -644,6 +693,21 @@
   .lg\:text-\[24px\] {
     @media (width >= 64rem) {
       font-size: 24px;
+    }
+  }
+  .lg\:text-\[30px\] {
+    @media (width >= 64rem) {
+      font-size: 30px;
+    }
+  }
+  .lg\:text-\[32px\] {
+    @media (width >= 64rem) {
+      font-size: 32px;
+    }
+  }
+  .lg\:text-\[36px\] {
+    @media (width >= 64rem) {
+      font-size: 36px;
     }
   }
   .lg\:text-\[40px\] {
@@ -674,6 +738,12 @@
   .lg\:text-\[80px\] {
     @media (width >= 64rem) {
       font-size: 80px;
+    }
+  }
+  .lg\:font-\[400\] {
+    @media (width >= 64rem) {
+      --tw-font-weight: 400;
+      font-weight: 400;
     }
   }
   .lg\:text-\[40p\] {
