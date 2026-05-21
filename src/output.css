@@ -13,6 +13,7 @@
     --text-2xl--line-height: calc(2 / 1.5);
     --font-weight-bold: 700;
     --radius-2xl: 1rem;
+    --radius-3xl: 1.5rem;
     --radius-4xl: 2rem;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
@@ -263,6 +264,9 @@
   .h-\[300px\] {
     height: 300px;
   }
+  .h-\[350px\] {
+    height: 350px;
+  }
   .h-\[1500px\] {
     height: 1500px;
   }
@@ -362,6 +366,9 @@
   .rounded-2xl {
     border-radius: var(--radius-2xl);
   }
+  .rounded-3xl {
+    border-radius: var(--radius-3xl);
+  }
   .rounded-4xl {
     border-radius: var(--radius-4xl);
   }
@@ -394,6 +401,9 @@
   .border-b-\[gray\] {
     border-bottom-color: gray;
   }
+  .bg-\[\#\#212731\] {
+    background-color: ##212731;
+  }
   .bg-\[\#28303D\] {
     background-color: #28303D;
   }
@@ -405,6 +415,9 @@
   }
   .bg-\[\#F4F4F5\] {
     background-color: #F4F4F5;
+  }
+  .bg-white {
+    background-color: var(--color-white);
   }
   .p-\[5px\] {
     padding: 5px;
@@ -506,6 +519,9 @@
   .text-\[40px\] {
     font-size: 40px;
   }
+  .text-\[50px\] {
+    font-size: 50px;
+  }
   .text-\[120px\] {
     font-size: 120px;
   }
@@ -526,6 +542,9 @@
   }
   .text-\[\#848C9A\] {
     color: #848C9A;
+  }
+  .text-\[\#A4AAB6\] {
+    color: #A4AAB6;
   }
   .text-\[gray\] {
     color: gray;
@@ -560,14 +579,29 @@
       display: none;
     }
   }
+  .lg\:h-\[0px\] {
+    @media (width >= 64rem) {
+      height: 0px;
+    }
+  }
   .lg\:h-\[150px\] {
     @media (width >= 64rem) {
       height: 150px;
     }
   }
+  .lg\:h-\[180px\] {
+    @media (width >= 64rem) {
+      height: 180px;
+    }
+  }
   .lg\:h-\[200px\] {
     @media (width >= 64rem) {
       height: 200px;
+    }
+  }
+  .lg\:h-\[250px\] {
+    @media (width >= 64rem) {
+      height: 250px;
     }
   }
   .lg\:h-\[300px\] {
@@ -660,6 +694,11 @@
       padding: 20x;
     }
   }
+  .lg\:px-\[0\] {
+    @media (width >= 64rem) {
+      padding-inline: 0;
+    }
+  }
   .lg\:px-\[0px\] {
     @media (width >= 64rem) {
       padding-inline: 0px;
@@ -678,6 +717,12 @@
   .lg\:text-start {
     @media (width >= 64rem) {
       text-align: start;
+    }
+  }
+  .lg\:text-2xl {
+    @media (width >= 64rem) {
+      font-size: var(--text-2xl);
+      line-height: var(--tw-leading, var(--text-2xl--line-height));
     }
   }
   .lg\:text-\[0px\] {
@@ -740,10 +785,21 @@
       font-size: 80px;
     }
   }
+  .lg\:text-\[100px\] {
+    @media (width >= 64rem) {
+      font-size: 100px;
+    }
+  }
   .lg\:font-\[400\] {
     @media (width >= 64rem) {
       --tw-font-weight: 400;
       font-weight: 400;
+    }
+  }
+  .lg\:font-\[500\] {
+    @media (width >= 64rem) {
+      --tw-font-weight: 500;
+      font-weight: 500;
     }
   }
   .lg\:text-\[40p\] {
